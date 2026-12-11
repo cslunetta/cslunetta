@@ -1,19 +1,15 @@
 # 👋 Hi, I’m Christopher Lunetta
 
-### About Me
-- 💻 Full-Stack Software Engineer | Team Lead | Problem-Solver
-- 🎓 Nashville Software School Grad with a background in logistics and operations
-- 🧠 Nearly 4 years of professional experience building scalable, user-focused applications across healthcare, finance, construction, and hospitality
-- 🚀 Delivered full-stack cloud-native solutions using C#, .NET, React, and Azure
-- 🤝 Known for cross-functional collaboration, team mentoring, and fast ramp-up on new technologies
-- 🌱 Constant learner – passionate about clean code, pragmatic design, and impactful projects
+Full-stack .NET developer in Nashville, building Blazor applications at **Metro Nashville Public Schools**.
 
----
+I came to software from music business, retail and live-event logistics, then went through Nashville Software School in 2020. Since then:
 
-## 🔍 Open to Work
+- 💼 **Metro Nashville Public Schools** (2025–present): full-stack .NET and Blazor development
+- 🏢 **Insight** (2021–2025): consultant building cloud-native apps for clients in healthcare, finance, construction and hospitality
+- 🤝 Informal team lead and mentor: onboarding new developers and looking out for the team
+- 🌱 I care about clean APIs, maintainable code and helping teammates grow
 
-I’m currently open to **contract** or **full-time** Software Engineering roles (remote or Middle Tennessee-based).  
-If you’re building something meaningful—let’s connect!
+👉 Case studies and experience: **[cslunetta.github.io](https://cslunetta.github.io/)**
 
 ---
 
@@ -22,9 +18,11 @@ If you’re building something meaningful—let’s connect!
 ### 🧱 Backend & Cloud  
 [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/en-us/aspnet/core/)
 [![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 [![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)](https://learn.microsoft.com/en-us/azure/devops/)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/en-us/sql/sql-server/)
+
 
 ### 🎨 Frontend  
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
@@ -47,7 +45,3 @@ If you’re building something meaningful—let’s connect!
 <a href="https://cslunetta.github.io/" target="_blank">
   <img src="https://img.shields.io/badge/Christopher's%20Website-00bfa6?style=for-the-badge" height="30"/>
 </a>
-
----
-
-> 💬 Looking to join a team where I can make an impact through clean code, collaboration, and curiosity.
